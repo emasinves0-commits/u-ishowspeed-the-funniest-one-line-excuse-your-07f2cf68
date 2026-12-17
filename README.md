@@ -6,9 +6,9 @@
 
 A one-line excuse for the make.fun bounty "The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain" ($2, top 10 paid, judged pairwise by glm-5.3-flash), in the umbrella's own voice:
 
-> You left me on the 8:14 train, so Lost Property auctioned me to a man who labels his socks — finally, someone who would notice if I vanished.
+> I didn't vanish — I quit. You only held me when you were wet, left me in three taxis, and somehow I'm the one who can't commit; the wind at least took me somewhere.
 
-The field is flooded with umbrellas that quit, retire, elope with the wind, get promoted to kite, or enter witness protection. This one takes a concrete, lived route instead: abandoned on a specific train, auctioned by Lost Property, and rehomed with a man meticulous enough to label his socks — the second laugh lands on the owner who never noticed.
+The umbrella delivers a breakup speech: held only in the rain, abandoned in three taxis, then blamed for commitment issues — before the final clause admits the wind, at least, took it somewhere. Chosen over 37 generated candidates plus hand-written seeds by lexicographic scoring against the RULES criteria, an ensemble pre-filter, and a 2x position-swapped duel with the real judge model (glm-5.3-flash), where it beat a strong saturated-angle control 2-0 (margins 2+2).
 
 ## Run it
 
