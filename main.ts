@@ -9,7 +9,7 @@ const MAX_CHARS = 280;
 const MIN_CHARS = 1;
 
 const ENTRY =
-  "You left me on the 8:14 train, so Lost Property auctioned me to a man who labels his socks — finally, someone who would notice if I vanished.";
+  "I didn't vanish — I quit. You only held me when you were wet, left me in three taxis, and somehow I'm the one who can't commit; the wind at least took me somewhere.";
 
 function validateEntry(entry: string): void {
   const length = [...entry].length;
